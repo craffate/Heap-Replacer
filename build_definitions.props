@@ -3,7 +3,6 @@
   <ImportGroup Label="PropertySheets" />
   <PropertyGroup Label="UserMacros">
     <HR_GAME>FNV</HR_GAME>
-    <HR_GAME_DIR>C:/Games/Fallout New Vegas</HR_GAME_DIR>
     <HR_NAME>NVHR</HR_NAME>
     <HR_NAME_LOWER>nvhr</HR_NAME_LOWER>
     <ARCH>AVX2</ARCH>
@@ -18,9 +17,6 @@
   <ItemGroup>
     <BuildMacro Include="HR_GAME">
       <Value>$(HR_GAME)</Value>
-    </BuildMacro>
-    <BuildMacro Include="HR_GAME_DIR">
-      <Value>$(HR_GAME_DIR)</Value>
     </BuildMacro>
     <BuildMacro Include="HR_NAME">
       <Value>$(HR_NAME)</Value>
